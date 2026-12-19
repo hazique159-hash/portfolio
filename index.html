@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<!--
+  kind: service (a person is hired)
+  deal — palette: mint-pink-accounts (green accent) carried onto a dark ground, because the
+         work shown is software and the client asked for a 3D page; type: work-sans;
+         hero: split (text left, the real thing right); radius: soft; buttons: solid;
+         close: close-type; nav: nav-split; footer: footer-columns
+  effect: one, bounded inside the hero frame (see the waiver note in README.md)
+-->
+<html lang="en" data-type="service" data-radius="soft" data-buttons="solid">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>document.documentElement.classList.add('js')</script>
+<title>Muhammad Hazique Qureshi — web and mobile developer, Karachi</title>
+<meta name="description" content="Muhammad Hazique Qureshi builds web and mobile applications in React, Next.js and React Native, and runs delivery as a Business Analyst at HBL IT &amp; Innovation Center in Karachi." />
+<meta name="page-type" content="service" />
+<meta name="site-kind" content="other" />
+<meta name="theme-color" content="#08090b" />
+<meta property="og:title" content="Muhammad Hazique Qureshi — web and mobile developer" />
+<meta property="og:description" content="React, Next.js and React Native work, and delivery management at HBL IT &amp; Innovation Center." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%233ddc84'/><text x='50' y='70' font-size='56' font-family='sans-serif' text-anchor='middle' fill='%23052414'>H</text></svg>" />
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.169.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__name" href="#top">Hazique Qureshi<b>.</b></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a class="btn btn--solid" href="mailto:hazique159@gmail.com">Email Hazique</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ─────────── Hero ─────────── -->
+  <section class="hero" id="top" data-enter>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="hero__eyebrow enter"><span class="hero__dot"></span> Karachi, Pakistan</p>
+        <h1 class="h1 enter">Web and mobile apps, built and delivered.</h1>
+        <div class="hero__actions enter">
+          <a class="btn btn--solid" href="#work">
+            See the work
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--line" href="mailto:hazique159@gmail.com">Email Hazique</a>
+        </div>
+        <dl class="facts enter">
+          <div><dt>Live projects</dt><dd>Seven, five of them public</dd></div>
+          <div><dt>Current role</dt><dd>HBL IT &amp; Innovation Center</dd></div>
+          <div><dt>Studying</dt><dd>MS Computer Science</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__visual enter">
+        <canvas id="webgl" aria-label="A slowly turning three-dimensional object, drawn live in the browser"></canvas>
+        <div class="hero__foot">
+          <p class="hero__tag"><b>WebGL</b> · drawn live, no video</p>
+          <button class="hero__pause" id="pause" type="button" aria-pressed="false" hidden>
+            <span class="hero__pause-ico" aria-hidden="true"></span>
+            <span id="pauseText">Pause the animation</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── Work ─────────── -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 class="h2">Selected work</h2>
+        <p>Five are live and open below. Each one started as a requirement and finished as a deploy.</p>
+      </div>
+
+      <div class="work">
+        <div class="work__row">
+
+          <article class="card">
+            <a class="card__shot" href="https://paksafemobilee.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/paksafe.jpg" width="1280" height="805"
+                   alt="The PakSafeMobiles home page, headed Verify and Protect Your Mobile Device, with Check IMEI and Find Retailers buttons" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="card__tags"><span>React</span><span>Web app</span></div>
+              <h3>Pakistan Safe Mobile</h3>
+              <p>
+                Checks a phone's IMEI against reported-stolen records before someone buys it,
+                takes reports of stolen handsets, and lists verified retailers to buy from.
+              </p>
+              <a class="card__link" href="https://paksafemobilee.vercel.app" target="_blank" rel="noopener">
+                paksafemobilee.vercel.app
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card__shot" href="https://vendor-manage.vercel.app/admin" target="_blank" rel="noopener">
+              <img src="assets/shots/vendor.jpg" width="1280" height="800"
+                   alt="The Sourcing Vendor's enterprise portal sign-in screen, with email and password fields and a Sign In button" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="card__tags"><span>Next.js</span><span>PostgreSQL</span></div>
+              <h3>Vendor Management System</h3>
+              <p>
+                Admins assign purchase orders with target quantities and dates; vendors log
+                multi-item deliveries with proof images and the system works out what is
+                delivered and what is left.
+              </p>
+              <ul class="card__points">
+                <li>Three roles: admin, vendor, delivery employee</li>
+                <li>Excel and PDF reports of deliveries</li>
+              </ul>
+              <a class="card__link" href="https://vendor-manage.vercel.app/admin" target="_blank" rel="noopener">
+                vendor-manage.vercel.app
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="work__row">
+
+          <article class="card">
+            <a class="card__shot" href="https://camerahaziq.vercel.app" target="_blank" rel="noopener">
+              <img src="assets/shots/aperture.jpg" width="1279" height="810"
+                   alt="The Aperture camera shop home page, its name set large over a dark night sky with the line Scroll into a world built for people who chase light" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="card__tags"><span>Frontend</span><span>Scroll UI</span></div>
+              <h3>Aperture — camera shop</h3>
+              <p>
+                A storefront for a camera shop that opens into a dark room and reveals the
+                featured body, the shelf, the glass and the counter as you scroll down it.
+              </p>
+              <a class="card__link" href="https://camerahaziq.vercel.app" target="_blank" rel="noopener">
+                camerahaziq.vercel.app
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card__shot" href="https://gonorthline.ca" target="_blank" rel="noopener">
+              <img src="assets/shots/northline.jpg" width="808" height="505"
+                   alt="The Northline Snow Removal home page, headed Shovelling off. Life on., beside a photograph of a snowed-in driveway" loading="lazy" />
+            </a>
+            <div class="card__body">
+              <div class="card__tags"><span>Frontend</span><span>Marketing site</span></div>
+              <h3>Northline Snow Removal</h3>
+              <p>
+                A seasonal snow-clearing service in Markham and Richmond Hill. The page sells one
+                flat winter price with a before-and-after drag slider, a chore-on/life-on switch
+                and short films of the work.
+              </p>
+              <a class="card__link" href="https://gonorthline.ca" target="_blank" rel="noopener">
+                gonorthline.ca
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <ul class="work__more">
+          <li>
+            <span class="work__more-tag">TypeScript</span>
+            <h3>Student Affairs Management System</h3>
+            <p>Student records and the administrative processes around them — requests, approvals and the paperwork that follows.</p>
+            <a class="card__link" href="https://affairsconnect.online" target="_blank" rel="noopener">affairsconnect.online</a>
+          </li>
+          <li>
+            <span class="work__more-tag">TypeScript</span>
+            <h3>Hotel Booking System</h3>
+            <p>Room search, availability and a booking flow that runs through to confirmation.</p>
+          </li>
+          <li>
+            <span class="work__more-tag">Python</span>
+            <h3>Class-Mate</h3>
+            <p>An academic desktop application built around core programming fundamentals.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── About ─────────── -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 class="h2">About Hazique Qureshi</h2>
+      </div>
+
+      <div class="about">
+        <div class="about__body">
+          <p>
+            I work as a Delivery Manager and Business Analyst at HBL IT &amp; Innovation Center,
+            where I track requirements from the first conversation through to deployment.
+          </p>
+          <p>
+            That means gathering and documenting what the business actually needs, turning it
+            into development tasks engineers can pick up, and staying with the work through
+            release and the troubleshooting that follows on VPS and server environments.
+          </p>
+          <p>
+            The other half is building. React, Next.js, TypeScript, React Native and WordPress,
+            deployed on VPS hosts with transactional email wired in through SMTP, Mailtrap and
+            Resend. Being able to write the requirement and the component that satisfies it
+            tends to make delivery faster and arguments shorter.
+          </p>
+        </div>
+
+        <dl class="about__list">
+          <div><dt>Based in</dt><dd>Karachi, Pakistan</dd></div>
+          <div><dt>Role</dt><dd>Delivery Manager / Business Analyst</dd></div>
+          <div><dt>Studying</dt><dd>MSCS, Mohammad Ali Jinnah University</dd></div>
+          <div><dt>Main stack</dt><dd>React · Next.js · TypeScript</dd></div>
+          <div><dt>Languages</dt><dd>English · Urdu</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── Stack ─────────── -->
+  <section id="stack">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 class="h2">The toolkit</h2>
+      </div>
+
+      <div class="stack">
+        <article>
+          <h3>Web development</h3>
+          <ul class="tools">
+            <li><img class="ic" src="assets/icons/react.svg" alt="" width="22" height="20" loading="lazy">React.js</li>
+            <li><img class="ic" src="assets/icons/nextjs.svg" alt="" width="22" height="22" loading="lazy">Next.js</li>
+            <li><img class="ic" src="assets/icons/typescript.svg" alt="" width="22" height="22" loading="lazy">TypeScript</li>
+            <li><img class="ic" src="assets/icons/javascript.svg" alt="" width="22" height="22" loading="lazy">JavaScript</li>
+            <li><img class="ic" src="assets/icons/html.svg" alt="" width="22" height="22" loading="lazy">HTML</li>
+            <li><img class="ic" src="assets/icons/css.svg" alt="" width="22" height="22" loading="lazy">CSS</li>
+            <li><img class="ic ic-ink" src="assets/icons/wordpress.svg" alt="" width="22" height="22" loading="lazy">WordPress</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Mobile</h3>
+          <ul class="tools">
+            <li><img class="ic" src="assets/icons/react.svg" alt="" width="22" height="20" loading="lazy">React Native</li>
+            <li>Cross-platform builds</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Deployment and hosting</h3>
+          <ul class="tools">
+            <li><img class="ic ic-ink" src="assets/icons/vercel.svg" alt="" width="22" height="19" loading="lazy">Vercel</li>
+            <li>VPS / VServer</li><li>Netcup</li><li>WP Engine</li><li>Domain and DNS setup</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Email delivery</h3>
+          <ul class="tools"><li>SMTP</li><li>Gmail SMTP</li><li>Mailtrap</li><li>Resend</li></ul>
+        </article>
+        <article>
+          <h3>Data and reporting</h3>
+          <ul class="tools">
+            <li><img class="ic" src="assets/icons/postgres.svg" alt="" width="21" height="22" loading="lazy">PostgreSQL</li>
+            <li><img class="ic" src="assets/icons/python.svg" alt="" width="22" height="22" loading="lazy">Python</li>
+            <li>REST APIs</li><li>Excel exports</li><li>PDF reports</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Delivery and analysis</h3>
+          <ul class="tools">
+            <li>Requirements gathering</li><li>Business analysis</li>
+            <li>Project coordination</li><li>Product management</li><li>WBS planning</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── Experience ─────────── -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 class="h2">Roles and training</h2>
+      </div>
+
+      <ol class="roles">
+        <li>
+          <div class="roles__when">2026</div>
+          <div>
+            <h3>Delivery Manager / Business Analyst</h3>
+            <span class="roles__org">HBL IT &amp; Innovation Center</span>
+            <ul class="roles__what">
+              <li>Coordinate delivery between business stakeholders and technical teams, tracking requirements from gathering through to deployment.</li>
+              <li>Gather, analyse and document business and functional requirements, and turn them into development tasks.</li>
+              <li>Support web application development, deployment and post-release troubleshooting across VPS and server environments.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="roles__when">2025</div>
+          <div>
+            <h3>Artificial intelligence training</h3>
+            <span class="roles__org">FriendzIT Solutions</span>
+            <ul class="roles__what">
+              <li>Completed hands-on training and project work applying core artificial-intelligence and machine-learning concepts.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="roles__when">2021</div>
+          <div>
+            <h3>Web design training</h3>
+            <span class="roles__org">Technocation</span>
+            <ul class="roles__what">
+              <li>Built responsive websites and strengthened front-end fundamentals in HTML, CSS and JavaScript.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ─────────── Education ─────────── -->
+  <section id="education">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 class="h2">Degrees and certificates</h2>
+      </div>
+
+      <div class="edu">
+        <div class="edu__list">
+          <div>
+            <span class="edu__when">2026 — present</span>
+            <h3>MS Computer Science</h3>
+            <p>Mohammad Ali Jinnah University, Karachi</p>
+          </div>
+          <div>
+            <span class="edu__when">2022 — 2026</span>
+            <h3>BS Computer Science</h3>
+            <p>Capital University of Science &amp; Technology, Islamabad</p>
+          </div>
+          <div>
+            <span class="edu__when">2020 — 2022</span>
+            <h3>F.Sc.</h3>
+            <p>Fauji Foundation College, New Lalazar, Rawalpindi</p>
+          </div>
+          <div>
+            <span class="edu__when">2018 — 2020</span>
+            <h3>Matriculation</h3>
+            <p>APS Askari 14, Rawalpindi</p>
+          </div>
+        </div>
+
+        <div class="certs">
+          <div>
+            <h3>Microsoft AI Product Manager</h3>
+            <p>Professional Certificate · Microsoft on Coursera</p>
+            <ul>
+              <li><a href="https://www.coursera.org/learn/microsoft-enterprise-product-management-fundamentals" target="_blank" rel="noopener">Enterprise Product Management Fundamentals <span>Dec 2026</span></a></li>
+              <li><a href="https://www.coursera.org/learn/project-management-creating-the-wbs" target="_blank" rel="noopener">Project Management: Creating the WBS <span>Nov 2026</span></a></li>
+              <li><span class="certs__plain">Market Research and Competitive Analysis <span>Dec 2026</span></span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>AI Fundamentals</h3>
+            <p>Google · Dec 2026</p>
+          </div>
+          <div>
+            <h3>Artificial Intelligence</h3>
+            <p>FriendzIT Solution, Giga Mall, Rawalpindi · 2025</p>
+          </div>
+          <div>
+            <h3>Web Development</h3>
+            <p>Technocation Training &amp; Software Development House · 2021</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── Close ─────────── -->
+  <section class="close" id="contact">
+    <div class="wrap">
+      <h2 class="h2">Contact Hazique</h2>
+      <p class="lead">
+        Open to delivery, business-analysis and frontend roles, and to freelance builds.
+      </p>
+
+      <a class="close__mail" href="mailto:hazique159@gmail.com">hazique159@gmail.com</a>
+
+      <p class="close__act">
+        <a class="btn btn--solid" href="mailto:hazique159@gmail.com">
+          Email Hazique
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </p>
+
+      <div class="close__grid">
+        <a class="close__grid-item" href="tel:+923140500595">
+          <svg class="ic-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></svg>
+          <span class="label">Phone</span><strong>0314 0500595</strong>
+        </a>
+        <a class="close__grid-item" href="https://www.linkedin.com/in/muhammad-hazique-qureshi-642602438/" target="_blank" rel="noopener">
+          <img class="ic" src="assets/icons/linkedin.svg" alt="" width="24" height="24" loading="lazy">
+          <span class="label">LinkedIn</span><strong>muhammad-hazique-qureshi</strong>
+        </a>
+        <div>
+          <svg class="ic-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          <span class="label">Location</span><strong>Karachi, Pakistan</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <p>© <span id="year">2026</span> Muhammad Hazique Qureshi · Product names and logos are trademarks of their owners</p>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

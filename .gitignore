@@ -1,0 +1,7 @@
+# the design kit's working folder (holds a Chrome profile)
+.taste-skill/
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
